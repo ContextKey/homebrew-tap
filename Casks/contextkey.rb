@@ -1,8 +1,8 @@
 # Homebrew cask template. Put this file as Casks/contextkey.rb in `ContextKey/homebrew-tap`:
 #   brew install --cask --no-quarantine ContextKey/tap/contextkey
 cask "contextkey" do
-  version "1.1.0"
-  sha256 "daf9f7206183ccca9ba05e0acef8e5d2cf999a4c9d415df00708b5642b811dfe"
+  version "2.0.0"
+  sha256 "bd89c048e816daa1ff240e6348bc1c6799f8d54abe79eaab19c41830fe999b00"
 
   url "https://github.com/ContextKey/ContextKey/releases/download/v#{version}/ContextKey-#{version}.zip"
   name "ContextKey"
